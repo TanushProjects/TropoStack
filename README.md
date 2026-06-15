@@ -16,7 +16,7 @@ py -m pip install -r requirements.txt
 py app.py
 ```
 
-Open **http://localhost:5000** — that's it. No separate scripts needed.
+
 
 ### What you get in the browser
 
